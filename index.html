@@ -29,6 +29,9 @@
   <link rel="manifest" href="./play.webmanifest">
   <title>Starglade</title>
   <style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;color:#f5ebd4;-webkit-user-select:none;user-select:none;touch-action:manipulation;background:#061524;font-family:system-ui}html,body,#frame,#deck,#arena,#launch{width:100%;height:100%;margin:0;position:absolute;inset:0;overflow:hidden}#arena{touch-action:none;outline:0;display:block}#deck{pointer-events:none}[hidden]{display:none!important}#launch{z-index:100;background:#061524}.sky-key{object-fit:cover;object-position:69% 36%;width:100%;height:100%;position:absolute;inset:0}#oops{z-index:5000;box-sizing:border-box;color:#ffe3b8;text-align:center;background:#071624f7;border:1px solid #bb956680;width:min(27rem,100vw - 32px);max-height:calc(100dvh - 32px);padding:25px;line-height:1.55;position:absolute;top:50%;left:50%;overflow:auto;transform:translate(-50%,-50%);box-shadow:0 3px 50px #06101b}#oops p{margin:0 0 12px}#oops a{color:#a4f4fe;border:1px solid #7fc9df80;padding:10px 22px;display:inline-block}@media (max-aspect-ratio:10/11){.sky-key{object-position:50% 38%;height:71%}}</style>
+  <script src="./assets/i18n-zh.js" defer></script>
+  <script src="./assets/i18n.js" defer></script>
+  <link rel="stylesheet" href="./assets/i18n.css">
   <script type="module" crossorigin src="./assets/index-BUc-f9XV.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-m5UqC7Ds.css">
 </head>
@@ -45,7 +48,7 @@
   <div id="welcome"></div>
 </section>
 <div id="oops" role="alert" hidden></div>
-<noscript>Turn on JavaScript to play Starglade.</noscript>
+<noscript>Turn on JavaScript to play Starglade. / 请开启 JavaScript 以游玩 Starglade。</noscript>
 <script>
   document.addEventListener('DOMContentLoaded', () => {
     const launch = document.getElementById('launch')

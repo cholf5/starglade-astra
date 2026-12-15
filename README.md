@@ -6,6 +6,12 @@
 
 Choose one of 200 Pilots and fight across three arenas. Push three lanes, take down the pylons and break the enemy orrery. Each 5v5 match runs on your device with four allied bots and five opponents.
 
+## Languages
+
+The browser build ships with Simplified Chinese and English. On a first visit the game follows your browser language: any `zh` locale opens in Simplified Chinese, everything else in English. The choice is remembered, and you can change it at any time under **Settings → Language** — on the title screen, in the pause menu, or during a match. Pilot names stay in their original Latin spelling; menus, tutorials, Pilots, abilities, items and match text are translated.
+
+Translation sources live in [`i18n-src/`](./i18n-src); the runtime is `assets/i18n.js` and the Chinese copy is `assets/i18n-zh.js`. Edit the source chunks, then run `node i18n-src/build.mjs` to rebuild the dictionary.
+
 ## Getting started
 
 Open **Play** to browse 200 Pilots. Each position has 40 specialists. Search by name or outfit, filter by position, or turn the page with the arrows. On touchscreens you can also swipe across the portraits. Select an ability to see its animation and read how it works.

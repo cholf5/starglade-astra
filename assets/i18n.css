@@ -1,0 +1,12 @@
+/* Language row inside the game's settings sheet. */
+.i18n-language{border-bottom:1px solid var(--faint);margin-bottom:2px}
+.i18n-language .sky-desc p{max-width:34em}
+.i18n-language .sky-choice{flex:0 0 47%}
+.i18n-language .sky-choice button{font-family:var(--sans,inherit)}
+@media (max-width:520px){
+  .i18n-language{flex-wrap:wrap;gap:10px}
+  .i18n-language .sky-choice{flex:1 1 100%}
+}
+
+/* Chinese headings split across spans need no word gap. */
+html[lang="zh-CN"] .pick-head h2 span{margin-inline-end:-.34em}
